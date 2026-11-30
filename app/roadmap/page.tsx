@@ -4,7 +4,7 @@ import { PageHead, SectionHead } from "@/components/PageHead";
 export const metadata = {
   title: "Roadmap — Lights Pi | Shipping cadence + what's next",
   description:
-    "What Lights Pi has shipped through v2.22 — MCP server, agentic chat, cue stacks and a locked show mode, a cue timeline, palettes and effects, audio-reactive lighting, MIDI and OSC, workspaces — and what's next.",
+    "What Lights Pi has shipped through v2.23 — MCP server, agentic chat, cue stacks and a locked show mode, a cue timeline, palettes and effects, audio-reactive lighting, MIDI and OSC, workspaces — and what's next.",
   openGraph: {
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
     title: "Roadmap — Lights Pi",
@@ -317,6 +317,12 @@ const roadmap: RoadmapQuarter[] = [
         release: "v2.22.0",
       },
       {
+        title: "v2.23.0 — show-day resilience",
+        description:
+          "A restart mid-show brings the cue stack back on the right cue and offers to resume effects and cue lists. Blackout survives a reboot; the pre-show check counts brown-outs and spots a stuck QLC+.",
+        release: "v2.23.0",
+      },
+      {
         title: "Automated workspace backups",
         description:
           "Nightly snapshots of fixtures, scenes, chases and cue lists, pruned to a daily, weekly and monthly set.",
@@ -338,7 +344,7 @@ const roadmap: RoadmapQuarter[] = [
       {
         title: "Power and network you can trust mid-show",
         description:
-          "The studio Pi still reports under-voltage, and the new pre-show check flags it. Next: a supply fix, riding out a brown-out, and a clear plan for Wi-Fi drops.",
+          "A restart now resumes the show and the pre-show check counts brown-outs. Next: a proper supply and cooling for the studio Pi, and a clear plan for Wi-Fi drops.",
         issue: 144,
       },
       {
@@ -398,7 +404,7 @@ export default function RoadmapPage() {
               <span className="text-amber-tungsten font-medium">{counts.shipped} shipped</span>, {counts.planned} in
               progress or planned
             </p>
-            <p className="mt-1">Latest release v2.22.0, November 2026</p>
+            <p className="mt-1">Latest release v2.23.0, November 2026</p>
           </>
         }
       />
