@@ -4,7 +4,7 @@ import { PageHead, SectionHead } from "@/components/PageHead";
 export const metadata = {
   title: "Roadmap — Lights Pi | Shipping cadence + what's next",
   description:
-    "What Lights Pi has shipped through v2.21 — MCP server, agentic chat, cue stacks and a locked show mode, a cue timeline, palettes and effects, audio-reactive lighting, MIDI and OSC, workspaces — and what's next.",
+    "What Lights Pi has shipped through v2.22 — MCP server, agentic chat, cue stacks and a locked show mode, a cue timeline, palettes and effects, audio-reactive lighting, MIDI and OSC, workspaces — and what's next.",
   openGraph: {
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
     title: "Roadmap — Lights Pi",
@@ -311,6 +311,12 @@ const roadmap: RoadmapQuarter[] = [
         release: "v2.21.0",
       },
       {
+        title: "v2.22.0 — building the show",
+        description:
+          "Scenes crossfade, save the current look as a scene, and edit blind without touching the rig. Cue timelines get fades, palette and effect cues; cue stacks start effects; show mode runs cue lists.",
+        release: "v2.22.0",
+      },
+      {
         title: "Automated workspace backups",
         description:
           "Nightly snapshots of fixtures, scenes, chases and cue lists, pruned to a daily, weekly and monthly set.",
@@ -392,7 +398,7 @@ export default function RoadmapPage() {
               <span className="text-amber-tungsten font-medium">{counts.shipped} shipped</span>, {counts.planned} in
               progress or planned
             </p>
-            <p className="mt-1">Latest release v2.21.0, November 2026</p>
+            <p className="mt-1">Latest release v2.22.0, November 2026</p>
           </>
         }
       />
