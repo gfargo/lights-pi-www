@@ -4,7 +4,7 @@ import { PageHead, SectionHead } from "@/components/PageHead";
 export const metadata = {
   title: "Roadmap — Lights Pi | Shipping cadence + what's next",
   description:
-    "What Lights Pi has shipped through v2.19 — MCP server, agentic chat, a Stage plan, a cue timeline, audio-reactive lighting, MIDI and OSC, workspaces, HTTPS over Tailscale — and what's next.",
+    "What Lights Pi has shipped through v2.21 — MCP server, agentic chat, cue stacks and a locked show mode, a cue timeline, palettes and effects, audio-reactive lighting, MIDI and OSC, workspaces — and what's next.",
   openGraph: {
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
     title: "Roadmap — Lights Pi",
@@ -299,6 +299,18 @@ const roadmap: RoadmapQuarter[] = [
         release: "v2.19.0",
       },
       {
+        title: "v2.20.0 — cue stacks + MIDI tab",
+        description:
+          "Numbered cues taken one at a time with GO, each with its own fade, delay and follow. Fire them from a MIDI pedal, OSC or an agent. A MIDI tab binds controls by learning them.",
+        release: "v2.20.0",
+      },
+      {
+        title: "v2.21.0 — show-ready",
+        description:
+          "A locked show screen for the iPad, a pre-show check and whole-show snapshots, cue lists that pause and start anywhere, palettes, and effects on top of the look.",
+        release: "v2.21.0",
+      },
+      {
         title: "Automated workspace backups",
         description:
           "Nightly snapshots of fixtures, scenes, chases and cue lists, pruned to a daily, weekly and monthly set.",
@@ -318,10 +330,10 @@ const roadmap: RoadmapQuarter[] = [
     heading: "From backend to hands-on",
     items: [
       {
-        title: "MIDI mapping in the web UI",
+        title: "Power and network you can trust mid-show",
         description:
-          "The listener and mappings exist; next is a MIDI tab with learn-to-bind, verified against real controllers.",
-        issue: 26,
+          "The studio Pi still reports under-voltage, and the new pre-show check flags it. Next: a supply fix, riding out a brown-out, and a clear plan for Wi-Fi drops.",
+        issue: 144,
       },
       {
         title: "OSC control surfaces",
@@ -380,7 +392,7 @@ export default function RoadmapPage() {
               <span className="text-amber-tungsten font-medium">{counts.shipped} shipped</span>, {counts.planned} in
               progress or planned
             </p>
-            <p className="mt-1">Latest release v2.19.0, November 2026</p>
+            <p className="mt-1">Latest release v2.21.0, November 2026</p>
           </>
         }
       />

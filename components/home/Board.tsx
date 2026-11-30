@@ -121,6 +121,78 @@ export function Board() {
           </figcaption>
         </figure>
 
+        {/* Show mode: a screenshot of the locked show page at iPad size. */}
+        <figure className="a-g t-big rise" style={{ backgroundColor: "#ff6a1f" }}>
+          <Image
+            src="/images/ui/show-ipad.png"
+            alt="Show mode on an iPad: cue 2 Sunset wash fading with the note As the curtain opens, cue 2.5 Ocean next, a huge orange GO, and Back and Blackout buttons."
+            width={2360}
+            height={1640}
+            sizes="(min-width: 900px) 60vw, 100vw"
+            className="shot"
+            style={{ width: "112%", left: "6%", top: "6%" }}
+          />
+          <figcaption className="cap" style={{ backgroundColor: "#ff6a1f", color: "#0a0a0a" }}>
+            <span className="block font-medium" style={{ fontSize: "18px" }}>Show mode</span>
+            <span className="block mt-1" style={{ fontSize: "16px", lineHeight: 1.4 }}>
+              A locked iPad screen: now, next, and a GO you can hit in the dark. A page-turner pedal works too.
+            </span>
+          </figcaption>
+        </figure>
+
+        {/* Pre-show check: the real check's rows, built at poster size. */}
+        <figure className="a-k t-big rise" style={{ backgroundColor: "#f1f1ee" }}>
+          <div
+            data-ui
+            aria-hidden="true"
+            className="absolute left-[20px] right-[20px] top-[8%] text-ink"
+            style={{ fontSize: "clamp(14px, 1.25vw, 19px)" }}
+          >
+            <span className="block font-medium" style={{ fontSize: "1.5em", color: "#047857" }}>Ready</span>
+            {[
+              ["✓", "DMX interface", "Found"],
+              ["✓", "QLC+ link", "Connected"],
+              ["✓", "Power", "No under-voltage"],
+              ["✓", "Services", "All running"],
+              ["✓", "Fixture walk", "8 of 8 respond"],
+            ].map(([mark, label, detail]) => (
+              <span key={label} className="mt-[0.5em] flex gap-[0.6em] bg-white px-[0.7em] py-[0.45em]">
+                <span className="font-medium" style={{ color: "#047857" }}>{mark}</span>
+                <span className="font-medium">{label}</span>
+                <span className="opacity-60 truncate">{detail}</span>
+              </span>
+            ))}
+          </div>
+          <figcaption className="cap" style={{ backgroundColor: "#f1f1ee", color: "#0a0a0a" }}>
+            <span className="block font-medium" style={{ fontSize: "18px" }}>Pre-show check and snapshots</span>
+            <span className="block mt-1" style={{ fontSize: "16px", lineHeight: 1.4 }}>
+              One verdict before doors. Save the whole show in one file and get it back in one step.
+            </span>
+          </figcaption>
+        </figure>
+
+        {/* Effects: a dimmer wave across five fixtures, built at poster size. */}
+        <figure className="a-e t-wide rise" style={{ backgroundColor: "#161616" }}>
+          <div
+            data-ui
+            aria-hidden="true"
+            className="absolute left-[20px] right-[20px] top-[12%] flex items-end gap-[0.8em]"
+            style={{ height: "45%", fontSize: "clamp(14px, 1.4vw, 20px)" }}
+          >
+            {[0.2, 0.55, 0.95, 0.6, 0.25, 0.08, 0.3].map((level, i) => (
+              <span key={i} className="flex-1 flex flex-col justify-end h-full">
+                <span className="block" style={{ height: `${level * 100}%`, backgroundColor: "#ff9600", opacity: 0.35 + level * 0.65 }} />
+              </span>
+            ))}
+          </div>
+          <figcaption className="cap" style={{ backgroundColor: "#161616", color: "#f1f1ee" }}>
+            <span className="block font-medium" style={{ fontSize: "18px" }}>Effects and palettes</span>
+            <span className="block mt-1" style={{ fontSize: "16px", lineHeight: 1.4 }}>
+              Waves, pulses and rainbows across the room on the beat. Palettes change every cue at once.
+            </span>
+          </figcaption>
+        </figure>
+
         {/* Workspaces: the real switcher, built at poster size. */}
         <figure className="a-w t-wide rise" style={{ backgroundColor: "#f1f1ee" }}>
           <div
