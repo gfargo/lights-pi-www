@@ -10,7 +10,7 @@ export const metadata = {
   openGraph: {
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
     title: "Use Cases - Lights Pi",
-    description: "Where a Pi-based DMX controller fits, from content studios to small venues",
+    description: "Where a Pi-based DMX controller fits, from content studios to small venues and theatre",
     type: "website",
   },
 };
@@ -64,13 +64,29 @@ const useCases = [
     scene: 0,
     title: "Small venues and events",
     description:
-      "Program dinner, first dance and party looks before the doors open, then run the night from a phone anywhere in the room. Cue lists step through timed looks when you press Go.",
+      "Program dinner, first dance and party looks before the doors open, then run the night from a phone anywhere in the room. A cue list plays a timed running order by itself; effects keep the dance floor moving.",
     uses: [
-      "Cue lists and chases for a running order",
+      "Cue lists you can pause, resume or start from any point",
+      "Effects on the beat: dimmer waves, pulses and rainbows",
       "One workspace per venue or production",
       "Wireless DMX with a transmitter such as a Chauvet D-Fi hub",
     ],
     fixtures: "Pars and wash lights, wireless DMX for long runs",
+  },
+  {
+    id: "theatre",
+    scene: 3,
+    title: "Theatre and live shows",
+    description:
+      "Write the show as numbered cues with fades and notes, then run it from a locked iPad screen with a big GO, or a foot pedal. Check the rig before doors, save the whole show in one file, and get it back in one step if anything changes mid-run.",
+    uses: [
+      "Cue stacks fired with GO, each with its own fade, delay and follow",
+      "Show mode: now, next, GO and Blackout on a screen nobody can break",
+      "Palettes, so changing the warm wash once changes every cue",
+      "A pre-show check and whole-show snapshots",
+      "GO from a MIDI pedal, a page-turner, or QLab over OSC",
+    ],
+    fixtures: "Pars, washes and a few specials on two or three groups",
   },
   {
     id: "education",
