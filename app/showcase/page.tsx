@@ -4,13 +4,12 @@ import { redirect } from "next/navigation";
 
 export const metadata = {
   title: "Showcase - Lights Pi",
-  description: "See what creators are building with Lights Pi",
+  description: "Example Lights Pi builds: what a rig for each kind of room might look like and cost",
 };
 
 const showcases = [
   {
     name: "Minimal YouTube Studio",
-    creator: "@techcreator",
     image: "🎥",
     fixtures: 3,
     budget: "$300",
@@ -19,7 +18,6 @@ const showcases = [
   },
   {
     name: "Mobile DJ Rig",
-    creator: "@djlights",
     image: "🎵",
     fixtures: 6,
     budget: "$1,200",
@@ -28,7 +26,6 @@ const showcases = [
   },
   {
     name: "Photography Studio",
-    creator: "@portraitpro",
     image: "📸",
     fixtures: 6,
     budget: "$800",
@@ -37,7 +34,6 @@ const showcases = [
   },
   {
     name: "Streaming Setup",
-    creator: "@streamking",
     image: "🎮",
     fixtures: 4,
     budget: "$450",
@@ -46,7 +42,6 @@ const showcases = [
   },
   {
     name: "Theater Production",
-    creator: "@stagecraft",
     image: "🎭",
     fixtures: 12,
     budget: "$2,000",
@@ -55,7 +50,6 @@ const showcases = [
   },
   {
     name: "Home Studio",
-    creator: "@musicmaker",
     image: "🎹",
     fixtures: 5,
     budget: "$600",
@@ -77,10 +71,10 @@ export default async function ShowcasePage() {
         {/* Header */}
         <div className="text-center mb-16">
           <h1 className="text-5xl font-bold mb-4">
-            Community <span className="text-gradient">Showcase</span>
+            Example <span className="text-gradient">builds</span>
           </h1>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto mb-8">
-            See what creators are building with Lights Pi
+            What a Lights Pi rig might look like for each kind of room. These are illustrations with rough budgets, not real installs; share yours below and it can replace one.
           </p>
 
           {/* Filters */}
@@ -117,7 +111,7 @@ export default async function ShowcasePage() {
                 <div className="flex items-center justify-between pt-4 border-t border-gray-800">
                   <div className="flex items-center text-sm text-gray-400">
                     <Users className="w-4 h-4 mr-1" />
-                    {showcase.creator}
+                    Example build
                   </div>
                   <div className="text-sm text-gray-400">
                     {showcase.fixtures} fixtures
