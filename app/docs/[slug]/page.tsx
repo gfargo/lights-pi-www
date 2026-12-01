@@ -17,6 +17,7 @@ import { DocsNavigation } from "@/components/docs/DocsNavigation"
 import { DocsFeedback } from "@/components/docs/DocsFeedback"
 import { DocsPageView } from "@/components/docs/DocsPageView"
 import { DocsTableOfContents } from "@/components/docs/DocsTableOfContents"
+import { DocsSetupHelp, SETUP_HELP_SLUGS } from "@/components/docs/DocsSetupHelp"
 
 export const revalidate = 3600
 
@@ -155,6 +156,7 @@ export default async function DocPage({
           </div>
         )}
 
+        {SETUP_HELP_SLUGS.has(slug) && <DocsSetupHelp />}
         <DocsNavigation prev={prev} next={next} />
         <DocsFeedback slug={slug} wikiUrl={doc.wikiUrl} />
         <DocsPageView slug={slug} title={doc.title} />

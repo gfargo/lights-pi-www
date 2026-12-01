@@ -57,6 +57,7 @@ export function Footer({ version }: FooterProps) {
         <Column className="md:col-span-2" label="Community" links={[
           { href: "https://github.com/gfargo/lights-pi", label: "GitHub", external: true },
           { href: "https://discord.com/invite/KGu9nE9Ejx", label: "Discord", external: true },
+          { href: "https://griffen.codes/consulting/", label: "Setup help", external: true },
           ...(showShowcase ? [{ href: "/showcase", label: "Showcase" }] : []),
           { href: "/contributing", label: "Contributing" },
         ]} />

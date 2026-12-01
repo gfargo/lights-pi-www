@@ -5,6 +5,7 @@ import { Board } from "@/components/home/Board";
 import { Kelvin } from "@/components/home/Kelvin";
 import { Build } from "@/components/home/Build";
 import { Price } from "@/components/home/Price";
+import { Help } from "@/components/home/Help";
 import { Close } from "@/components/home/Close";
 
 /**
@@ -16,7 +17,8 @@ import { Close } from "@/components/home/Close";
  *  5. Kelvin  — the one control that shows what fixtures do, at poster size.
  *  6. Build   — ten minutes from parts to light.
  *  7. Price   — from $160, once; the software is free.
- *  8. Close   — build it this weekend.
+ *  8. Help    — or get personalized setup help from the person who builds it.
+ *  9. Close   — build it this weekend.
  */
 export default function Home() {
   return (
@@ -28,6 +30,7 @@ export default function Home() {
       <Kelvin />
       <Build />
       <Price />
+      <Help />
       <Close />
     </>
   );
