@@ -410,7 +410,7 @@ export default function RoadmapPage() {
               <span className="text-amber-tungsten font-medium">{counts.shipped} shipped</span>, {counts.planned} in
               progress or planned
             </p>
-            <p className="mt-1">Latest release v2.24.0, November 2026</p>
+            <p className="mt-1">Latest release v2.24.1, November 2026</p>
           </>
         }
       />
